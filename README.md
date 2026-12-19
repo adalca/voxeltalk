@@ -2,7 +2,7 @@
 (Virtual) Talks on Machine Learning in Medical Image Analysis
 
 The seminar is usually **at 1pm EST**. Until further notice, it will remain virtual. 
-For details contact [Adrian V. Dalca](http://adalca.mit.edu).
+For details contact [Adrian V. Dalca](https://adalca.github.io/).
 
 | Date | Name | Title | Details |  
 | ---------- | --- | --- | --- |  
